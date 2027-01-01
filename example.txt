@@ -1,0 +1,8 @@
+00:000 00:000 OC: Starting OpenCore...
+00:118 00:118 OC: OcMiscEarlyInit...
+00:241 00:123 OC: Loaded configuration of 41120 bytes
+00:402 00:161 OC: Got 9 drivers
+00:431 00:029 OC: Driver HfsPlus.efi at 0 cannot be found!
+00:688 00:257 OCABC: MAT support is 1
+00:912 00:224 OCABC: All slides are usable! You can disable ProvideCustomSlide!
+01:377 00:465 OCB: System has no boot entries

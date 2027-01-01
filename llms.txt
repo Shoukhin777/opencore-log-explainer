@@ -1,0 +1,13 @@
+# OpenCore Log Explainer
+
+> Explains where a Hackintosh start stopped and what to try. Reads an OpenCore log or the last line on the screen and answers in plain words.
+
+- README.md
+- explain.py
+- rules.py
+- tool.py
+- example.txt
+- test_tool.py
+
+Limits: It knows common messages from OpenCore and from the macOS start. A message that it does not know may still be the cause. Lines that also appear in a normal start are marked as possible, not as certain.
+It reads the files you name and writes only the outputs you ask for. It uses no network.
